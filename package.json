@@ -1,6 +1,6 @@
 {
   "name": "@cagatay-unal/babel-ui-web",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "babel-ui-web design system (React + Tailwind + CVA)",
   "author": "cagatay-unal",
   "license": "UNLICENSED",
