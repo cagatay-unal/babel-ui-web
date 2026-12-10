@@ -1,6 +1,6 @@
 {
   "name": "@cagatay-unal/babel-ui-web",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "babel-ui-web design system (React + Tailwind + CVA)",
   "author": "cagatay-unal",
   "license": "UNLICENSED",
@@ -16,7 +16,7 @@
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
     },
-    "./styles.css": "./dist/styles/global.css"
+    "./styles.css": "./dist/styles/styles/global.css"
   },
   "files": [
     "dist"
