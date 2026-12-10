@@ -1,6 +1,12 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Skeleton } from "./Skeleton";
-import type { SkeletonProps } from "./Skeleton.types";
+import type { SkeletonSize } from "./Skeleton.types";
+import { NUMERIC_SIZES } from "@/shared/constants";
+
+const EXCLUDED_SIZES = [2, 4, 8] as const;
+const sizeList = NUMERIC_SIZES.filter(
+  (size): size is SkeletonSize => !(EXCLUDED_SIZES as readonly number[]).includes(size),
+);
 
 const meta = {
   title: "Components/Skeleton",
@@ -9,15 +15,17 @@ const meta = {
   },
   component: Skeleton,
   tags: ["autodocs"],
+  argTypes: {
+    size: {
+      control: "select",
+      options: sizeList,
+    },
+  },
 } satisfies Meta<typeof Skeleton>;
 
 export default meta;
 
 type Story = StoryObj<typeof meta>;
-
-const sizeList = [12, 16, 20, 24, 32, 40, 48, 56, 64] satisfies NonNullable<
-  SkeletonProps["size"]
->[];
 
 export const Default: Story = {
   args: {

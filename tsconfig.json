@@ -15,7 +15,13 @@
     "noEmit": true,
     // Path alias
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@components": ["./src/components/index.ts"],
+      "@components/*": ["./src/components/*"],
+      "@types": ["./src/shared/types/index.ts"],
+      "@types/*": ["./src/shared/types/*"],
+      "@utils": ["./src/shared/utils/index.ts"],
+      "@utils/*": ["./src/shared/utils/*"]
     }
   },
   "include": ["src", ".storybook/**/*", "*.config.ts", "vitest.setup.ts"]

@@ -1,6 +1,6 @@
 import * as React from "react";
 import { cva, type VariantProps } from "class-variance-authority";
-import { cn } from "@/shared/utils";
+import { cn } from "@utils";
 import { ICON_MAP } from "./icon-map";
 import { ICON_SIZE_TOKENS, type IconSize } from "./tokens";
 import type { IconName } from "./types";
@@ -8,14 +8,13 @@ import type { IconName } from "./types";
 const iconVariants = cva("icon inline-block shrink-0 align-middle", {
   variants: {
     variant: {
-      current: "text-foreground",
-      primary: "text-primary",
-      secondary: "text-secondary",
-      success: "text-success",
-      info: "text-info",
-      warning: "text-warning",
-      danger: "text-danger",
-      muted: "text-foreground-muted",
+      current: "text-current",
+      primary: "text-on-primary",
+      secondary: "text-on-secondary",
+      success: "text-on-success",
+      info: "text-on-info",
+      warning: "text-on-warning",
+      danger: "text-on-danger",
     },
   },
   defaultVariants: {

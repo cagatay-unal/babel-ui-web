@@ -3,7 +3,7 @@
   --token-color-primary: var(--orange-500);
   --token-color-primary-light: var(--orange-50);
   --token-color-primary-dark: var(--orange-600);
-  --token-color-on-primary: var(--gray-950);
+  --token-color-on-primary: var(--white);
   --token-color-on-primary-light: var(--orange-800);
   --token-color-on-primary-dark: var(--gray-950);
 
@@ -11,7 +11,7 @@
   --token-color-secondary: var(--purple-500);
   --token-color-secondary-light: var(--purple-50);
   --token-color-secondary-dark: var(--purple-600);
-  --token-color-on-secondary: var(--gray-50);
+  --token-color-on-secondary: var(--white);
   --token-color-on-secondary-light: var(--purple-800);
   --token-color-on-secondary-dark: var(--white);
 
@@ -28,7 +28,7 @@
   --token-color-success: var(--green-500);
   --token-color-success-light: var(--green-50);
   --token-color-success-dark: var(--green-600);
-  --token-color-on-success: var(--gray-950);
+  --token-color-on-success: var(--white);
   --token-color-on-success-light: var(--green-800);
 
   /* Info */

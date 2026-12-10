@@ -1,6 +1,6 @@
 import type { DividerProps } from "./Divider.types";
-import { cn } from "@/shared/utils";
 import { dividerVariants } from "./Divider.styles";
+import { cn } from "@utils";
 
 export const Divider = ({
   variant = "solid",

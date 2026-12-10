@@ -2,6 +2,7 @@
   --token-color-primary: var(--x-brand-color-green);
   --token-color-primary-light: var(--x-brand-color-green-light);
   --token-color-primary-dark: var(--x-brand-color-green-dark);
+  --token-color-on-primary: var(--x-brand-color-dark);
 }
 
 [data-theme="dark"] {

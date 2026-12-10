@@ -1,8 +1,10 @@
 import type { HTMLAttributes } from "react";
+import type { SizeProps, NumericSize } from "@types";
 
-export interface SkeletonProps extends HTMLAttributes<HTMLDivElement> {
+export type SkeletonSize = Exclude<NumericSize, 2 | 4 | 8>;
+
+export interface SkeletonProps extends HTMLAttributes<HTMLDivElement>, SizeProps<SkeletonSize> {
   shape?: "circle" | false;
-  size?: 12 | 16 | 20 | 24 | 32 | 40 | 48 | 56 | 64;
   width?: string;
   height?: string;
   radius?: string;

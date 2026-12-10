@@ -1,6 +1,6 @@
 import type { SkeletonProps } from "./Skeleton.types";
 import { skeletonVariants } from "./Skeleton.styles";
-import { cn } from "@/shared/utils";
+import { cn } from "@utils";
 
 export const Skeleton = ({
   shape = false,

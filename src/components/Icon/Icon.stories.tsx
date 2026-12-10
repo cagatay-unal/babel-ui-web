@@ -66,10 +66,6 @@ export const AllIcons: Story = {
             <Icon name="check" size="xl" variant="danger" className="stroke-4" />
             <span className="mt-1 text-xs">check</span>
           </div>
-          <div className="flex flex-col items-center justify-center gap-2 rounded-md border border-border bg-background p-4 text-center text-foreground">
-            <Icon name="check" size="xl" variant="muted" className="stroke-4" />
-            <span className="mt-1 text-xs">check</span>
-          </div>
         </div>
       </div>
       <div className="space-y-4">
