@@ -9,12 +9,12 @@ const iconVariants = cva("icon inline-block shrink-0 align-middle", {
   variants: {
     variant: {
       current: "text-current",
-      primary: "text-on-primary",
-      secondary: "text-on-secondary",
-      success: "text-on-success",
-      info: "text-on-info",
-      warning: "text-on-warning",
-      danger: "text-on-danger",
+      primary: "text-primary",
+      secondary: "text-secondary",
+      success: "text-success",
+      info: "text-info",
+      warning: "text-warning",
+      danger: "text-danger",
     },
   },
   defaultVariants: {
